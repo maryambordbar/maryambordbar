@@ -6,7 +6,7 @@ Tip: Replace links (GitHub, LinkedIn, email) and add your projects later.
 
 <div align="center">
 
-# 🌸 Maryam Bardbar
+# 🌸 Maryam Bardbar 🌸
 ### Computer Engineering Student • AI & IoT Member • Curious Builder 🤖✨
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=900&center=true&vCenter=true&width=520&lines=AI+%26+IoT+Enthusiast;Learning-by-building+%F0%9F%A7%A0;From+Hello+World+to+Real+World;Open+to+collaboration+%F0%9F%A4%9D" alt="Typing SVG" />
